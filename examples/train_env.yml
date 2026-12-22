@@ -1,0 +1,19 @@
+name: train-env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pygame
+  - numpy
+  - ipykernel
+  - matplotlib
+  - pytorch
+  - pip
+  - pip:
+      - crosswalk-env==0.1.2
+      - gymnasium
+      - stable-baselines3
+      - tensorboard
+      - setuptools<81
